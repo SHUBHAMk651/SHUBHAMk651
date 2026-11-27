@@ -9,7 +9,7 @@ Passionate about Threat Analysis, Phishing Investigation, and Securing Organizat
 
 - 🌱 Currently learning **Network Security, SOC, Ethical Hacking, Python**
 
-- 📫 How to reach me: **shubhammkumar367@gmail.com**
+- 📫 How to reach me: **shubhammkumar3678@gmail.com**
 
 ### 🛡️ Skills
 `Cyber Security` `Threat Analysis` `Phishing Analysis` `Network Security` `SOC` `Linux` `Python` `Git` `GitHub` `Report Writing`
